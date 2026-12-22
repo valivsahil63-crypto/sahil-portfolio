@@ -1,6 +1,6 @@
 # Sahil Valiv – Developer Portfolio 🚀
 
-> Personal portfolio website of **Sahil Valiv**, a Java Full-Stack Developer specializing in Spring Boot 3, REST APIs, MySQL, and modern front-end web development.
+> Personal portfolio website of **Sahil Valiv**, a Java Full-Stack Developer specializing in Java 21, Spring Boot, Spring Security, JWT, React, REST APIs, PostgreSQL, and modern front-end web development.
 
 [![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge&logo=githubpages)](https://valivsahil63-crypto.github.io/sahil-portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/valivsahil63-crypto)
@@ -14,6 +14,7 @@
 - **Hero Avatar Stage:** 3D animated software developer with floating tech stack badges (*Java 17*, *Spring Boot 3*, *MySQL*, *REST APIs*).
 - **One-Click Resume Download:** Integrated ATS-friendly resume download directly from the navigation bar, hero CTA, and contact section.
 - **Featured Project Showcase:** Direct GitHub repository links, tech stack tags, and architecture breakdowns for:
+  - [DevReady – Technical Interview Practice Platform](https://github.com/Rudrx17/devready) (Java 21, Spring Boot, Spring Security, JWT, React, PostgreSQL)
   - [College Placement Management System](https://github.com/valivsahil63-crypto/College-Placement-Management-System-) (Spring Boot 3, Spring Security, JPA, Thymeleaf, MySQL)
   - [Smart Car Parking System](https://github.com/valivsahil63-crypto/SmartCarParkingSystem) (JavaScript, Normalized MySQL schema)
   - [FinanceHub AI Dashboard](https://github.com/valivsahil63-crypto) (Chart.js, AI Assistant)
@@ -27,7 +28,8 @@
 
 - **Core Technologies:** HTML5, CSS3, JavaScript (ES6+)
 - **3D Graphics & Animations:** Three.js (WebGL)
-- **Backend Stack Focus:** Java 17, Spring Boot 3, Spring Security, Spring Data JPA / Hibernate, RESTful APIs, MySQL, Maven
+- **Backend Stack Focus:** Java 21, Spring Boot, Spring Security, JWT, Spring Data JPA / Hibernate, RESTful APIs, PostgreSQL, MySQL, Maven
+- **Frontend:** React, JavaScript (ES6+), HTML5, CSS3
 - **Deployment:** GitHub Pages
 
 ---
